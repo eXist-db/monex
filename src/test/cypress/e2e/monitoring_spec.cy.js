@@ -45,22 +45,22 @@ describe('Monex index page', () => {
 
     // The collapse button of the box widget hides the direct children .box-body and .box-footer of its box. A wrapper
     // element between the box and its body, as a with: binding on a div makes, leaves it nothing to hide.
-    ;['Node lookups'].forEach((title) => {
+    // A panel for an extension the server does not have (the vector extension, the NodeLookups bean) hides itself once the
+    // first poll has come in. The check does not depend on that: it waits for the poll, stops polling, and shows a hidden
+    // panel again, so the markup is tested on every server and no later poll can hide the panel under the test.
+    ;['Embeddings', 'Node lookups'].forEach((title) => {
       it(`should collapse and expand the ${title} panel`, () => {
+        cy.waitForMonitoringViewModel({ timeout: 20000 })
+        cy.get('#pause-btn').click()
         cy.contains('.box-title', title).closest('.box').as('panel')
         cy.get('@panel').children('.box-header').should('have.length', 1)
         cy.get('@panel').children('.box-body').should('have.length', 1)
-        cy.get('@panel').then(($panel) => {
-          // the panel is hidden on a server without the extension it shows; the structure above is checked either way
-          if (!$panel.is(':visible')) {
-            return
-          }
-          cy.get('#pause-btn').click()
-          cy.get('@panel').find('[data-widget="collapse"]').click()
-          cy.get('@panel').children('.box-body').should('not.be.visible')
-          cy.get('@panel').find('[data-widget="collapse"]').click()
-          cy.get('@panel').children('.box-body').should('be.visible')
-        })
+        cy.get('@panel').invoke('show')
+        cy.get('@panel').should('be.visible')
+        cy.get('@panel').find('[data-widget="collapse"]').click()
+        cy.get('@panel').children('.box-body').should('not.be.visible')
+        cy.get('@panel').find('[data-widget="collapse"]').click()
+        cy.get('@panel').children('.box-body').should('be.visible')
       })
     })
 
