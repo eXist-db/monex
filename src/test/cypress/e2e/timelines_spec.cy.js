@@ -35,6 +35,14 @@ describe('Monex timelines page', () => {
         expect(interceptions, 'img path css').to.have.length(0)
       })
     })
+
+    // chartjs-plugin-zoom 3.x uses Pointer Events; Hammer.js is unused.
+    it('does not include the hammer.js script', () => {
+      cy.visitMonexTimelinesPage({ instance: 'localhost' })
+      cy.get('#reportrange').should('be.visible')
+      cy.get('script[src$="hammer.min.js"]').should('not.exist')
+      cy.get('script[src$="chartjs-plugin-zoom.min.js"]').should('exist')
+    })
   })
 
   describe('stored snapshots', () => {
