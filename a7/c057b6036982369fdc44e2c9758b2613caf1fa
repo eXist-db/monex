@@ -1,0 +1,20 @@
+src/test/cypress/e2e/timelines_spec.cy.js
+  s_07fd568840f683::t_46791c3020833f 40,43-44
+  s_07fd568840f683::t_5cf290d040d15d 38-39,41-42,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a7c057b6036982369fdc44e2c9758b2613caf1fa",
+  "prompts": {},
+  "sessions": {
+    "s_07fd568840f683": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "866532ec-cbe5-4766-a03a-edb14699eae5",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
