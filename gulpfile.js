@@ -50,7 +50,6 @@ const paths = {
       "node_modules/bootstrap-daterangepicker/moment.min.js",
       "node_modules/chart.js/dist/chart.umd.min.*",
       "node_modules/chartjs-adapter-moment/dist/chartjs-adapter-moment.min.js",
-      "node_modules/hammerjs/hammer.min.js",
       "node_modules/chartjs-plugin-zoom/dist/chartjs-plugin-zoom.min.js",
       "node_modules/datatables.net/js/jquery.dataTables.min.js",
       "node_modules/datatables.net-bs/js/dataTables.bootstrap.min.js",
