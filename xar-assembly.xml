@@ -26,7 +26,7 @@
 
     <prepare>pre-install.xql</prepare>
     <finish>post-install.xql</finish>
-    <permissions password="monex" user="monex" group="monex" mode="rw-rw-r--"/>
+    <permissions user="monex" group="monex" mode="rw-rw-r--"/>
 
     <!-- includes everything in src/main/xar-resources, README.md, and LICENSE -->
     <fileSets>
