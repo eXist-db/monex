@@ -297,6 +297,7 @@
         <change version="4.2.5">
             <ul xmlns="http://www.w3.org/1999/xhtml">
                 <li>Security: the monex account is created without a password - <a href="https://github.com/eXist-db/monex/security/advisories/GHSA-cpfq-f7fh-hvjq">GHSA-cpfq-f7fh-hvjq</a></li>
+                <li>Fixed: can be installed on eXist-db 6.1.0 and later again - <a href="https://github.com/eXist-db/monex/issues/334">#334</a></li>
             </ul>
         </change>
     </changelog>
