@@ -294,6 +294,11 @@
                 <li>Attach javadoc and sources to bundle - <a href="https://github.com/eXist-db/monex/pull/331">#331</a></li>
             </ul>
         </change>
+        <change version="4.2.5">
+            <ul xmlns="http://www.w3.org/1999/xhtml">
+                <li>Security: the monex account is created without a password - <a href="https://github.com/eXist-db/monex/security/advisories/GHSA-cpfq-f7fh-hvjq">GHSA-cpfq-f7fh-hvjq</a></li>
+            </ul>
+        </change>
     </changelog>
 
 </package>
