@@ -273,7 +273,7 @@
             <configuration>
               <description>monex</description>
               <releaseName>v${project.version}</releaseName>
-              <tag>${project.version}</tag>
+              <tag>v${project.version}</tag>
               <fileSets>
                 <fileSet>
                   <directory>${project.build.directory}</directory>
@@ -425,7 +425,7 @@
           </mavenExecutorId>
           <!-- avoid a bug with GPG plugin hanging http://jira.codehaus.org/browse/MGPG-9 -->
           <autoVersionSubmodules>true</autoVersionSubmodules>
-          <tagNameFormat>@{project.version}</tagNameFormat>
+          <tagNameFormat>v@{project.version}</tagNameFormat>
         </configuration>
       </plugin>
     </plugins>
