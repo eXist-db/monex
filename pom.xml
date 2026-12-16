@@ -57,6 +57,7 @@
 
     <exist.java-api.version>5.4.0</exist.java-api.version>            <!-- The eXist-db XQuery Java Module API version -->
     <exist.processor.version>6.1.0</exist.processor.version>          <!-- The version of eXist-db needed by this EXPath Module -->
+    <exist.docker.tag>6.4.0</exist.docker.tag>                        <!-- The eXist-db Docker image the integration tests run on; 6.4.0 is the first one available for ARM -->
 
     <jackson.version>2.19.1</jackson.version>
     <websocket.api.version>1.1</websocket.api.version>
@@ -360,7 +361,7 @@
           <images>
             <image>
               <alias>existdb-docs-tests</alias>
-              <name>existdb/existdb:${exist.processor.version}</name>
+              <name>existdb/existdb:${exist.docker.tag}</name>
               <run>
                 <ports>
                   <!-- loopback only: the test instance has an empty admin password -->
