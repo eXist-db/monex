@@ -354,7 +354,7 @@
       <plugin>
         <groupId>io.fabric8</groupId>
         <artifactId>docker-maven-plugin</artifactId>
-        <version>0.46.0</version>
+        <version>0.49.0</version>
         <configuration>
           <verbose>true</verbose>
           <images>
@@ -363,7 +363,8 @@
               <name>existdb/existdb:${exist.processor.version}</name>
               <run>
                 <ports>
-                  <port>8080:8080</port>
+                  <!-- loopback only: the test instance has an empty admin password -->
+                  <port>127.0.0.1:8080:8080</port>
                 </ports>
                 <volumes>
                   <bind>
